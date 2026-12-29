@@ -9,9 +9,10 @@ Rukio Git は Git / GitHub のデスクトップクライアントです。こ�
 | 環境 | ファイル |
 | --- | --- |
 | macOS 13 以降 / Apple Silicon | `RukioGit_<version>_macOS_arm64.dmg` |
-| macOS 13 以降 / Intel | `RukioGit_<version>_macOS_x64.dmg` |
 | Windows / x64 | `RukioGit_<version>_Windows_x64_setup.exe` |
 | Linux / x64 | `RukioGit_<version>_Linux_x64.deb` または `RukioGit_<version>_Linux_x64.AppImage` |
+
+macOS Intel 版は [v0.3.0](https://github.com/kidatti/RukioGit/releases/tag/v0.3.0) が最後です。v0.4.0 以降は配布しません。
 
 機能と使い方は [Rukio Git の紹介ページ](https://www.apiless.com/rukio_git) をご覧ください。
 
